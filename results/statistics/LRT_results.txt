@@ -1,0 +1,8 @@
+M0 lnL: -11483.232107
+M2 lnL: -11467.598317
+Overall omega: 0.00583
+Background omega: 0.00369
+Diving omega: 0.00987
+Likelihood ratio: 31.267579999999725
+Degrees of freedom: 1
+P-value: 2.248025281601718e-08

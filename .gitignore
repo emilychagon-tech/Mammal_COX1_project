@@ -1,0 +1,16 @@
+/genomics_env/
+/.local-generated/
+__pycache__/
+*Zone.Identifier
+/results/iqtree/COX1.bionj
+/results/iqtree/COX1.ckp.gz
+/results/iqtree/COX1.mldist
+/results/iqtree/COX1.model.gz
+/results/iqtree/COX1.splits.nex
+/results/paml/*/2NG.*
+/results/paml/*/4fold.nuc
+/results/paml/*/codeml.ctl
+/results/paml/*/lnf
+/results/paml/*/rst
+/results/paml/*/rst1
+/results/paml/*/rub
